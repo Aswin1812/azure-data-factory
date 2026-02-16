@@ -1,0 +1,9 @@
+{
+	"name": "dataFactory-Learnin-Aswin",
+	"location": "southindia",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "abcf028a-464c-40a8-b057-e0eb566f97f5",
+		"tenantId": "28d9dfe3-a940-4b5a-a117-b4ae59473b7e"
+	}
+}
